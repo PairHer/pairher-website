@@ -84,3 +84,22 @@ footer nav{padding:0;gap:22px;justify-content:flex-start}footer a{color:var(--mu
   .steps,.why,.gyms{grid-template-columns:1fr}.why,.join{padding:34px 22px}
   section{padding:44px 0}.lead{font-size:17px}
 }
+
+/* Expandable steps (How it works) */
+button.step{font:inherit;color:inherit;border:2px solid transparent;cursor:pointer;display:block;width:100%;transition:border-color .2s,box-shadow .2s,transform .2s}
+button.step:hover{box-shadow:0 10px 26px rgba(116,33,79,.10);transform:translateY(-2px)}
+button.step[aria-expanded=true]{border-color:var(--button);box-shadow:0 10px 26px rgba(116,33,79,.12)}
+.more{display:inline-flex;align-items:center;gap:6px;margin-top:14px;color:var(--button);font-weight:600;font-size:15px}
+.more i{font-style:normal;transition:transform .2s;display:inline-block}
+button.step[aria-expanded=true] .more i{transform:rotate(180deg)}
+.panel{background:#fff;border-radius:28px;margin-top:22px;padding:34px;text-align:left;animation:drop .3s ease}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.pd{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:center}
+.pframe{background:#1D1B1C;border-radius:38px;padding:9px;box-shadow:0 20px 44px rgba(116,33,79,.2)}
+.pframe img{width:100%;height:auto;border-radius:30px}
+.ptext h3{font-size:30px;margin-bottom:8px}.ptext p{color:var(--muted);font-size:17px;margin:0 0 16px}
+.ptext ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.ptext li{padding-left:28px;position:relative;line-height:1.5}
+.ptext li::before{content:'✓';position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--card);color:var(--button);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+@media (max-width:860px){.panel{margin:0 0 4px;padding:22px}.pd{grid-template-columns:1fr;gap:22px}.pframe{max-width:230px;margin:0 auto}.ptext h3{font-size:26px}.steps .panel{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){.panel{animation:none}button.step{transition:none}}

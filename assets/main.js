@@ -23,3 +23,25 @@
     }).finally(function () { btn.disabled = false; btn.textContent = 'Notify me'; });
   });
 })();
+
+// How it works: tap a step to open its details (one at a time).
+(function () {
+  var grid = document.getElementById('steps'), panel = document.getElementById('step-panel');
+  if (!grid || !panel) return;
+  var buttons = grid.querySelectorAll('button.step'), open = null;
+  var narrow = function () { return window.matchMedia('(max-width:860px)').matches; };
+  function place(btn) { if (narrow()) btn.after(panel); else grid.after(panel); }
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var n = btn.getAttribute('data-step');
+      buttons.forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
+      if (open === n) { panel.hidden = true; open = null; return; }
+      panel.innerHTML = document.getElementById('detail-' + n).innerHTML;
+      place(btn); panel.hidden = false; btn.setAttribute('aria-expanded', 'true'); open = n;
+      if (narrow()) panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  });
+  window.addEventListener('resize', function () {
+    if (open) place(grid.querySelector('[data-step="' + open + '"]'));
+  });
+})();

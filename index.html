@@ -52,11 +52,40 @@
 <section id="how" class="center">
   <h2>How PairHer works</h2>
   <p class="sub">From "I'd love a gym buddy" to your first session together in three steps.</p>
-  <div class="steps">
-    <div class="step"><div class="num">1</div><h3>Find her</h3><p>Filter by gym, training style, experience, and the days and times you train.</p></div>
-    <div class="step"><div class="num">2</div><h3>Chat &amp; plan</h3><p>Get to know each other, then pick a day, time and gym for your first workout.</p></div>
-    <div class="step"><div class="num">3</div><h3>Train together</h3><p>Log your sets, earn awards and keep your streak going, side by side.</p></div>
+  <div class="steps" id="steps">
+    <button class="step" type="button" aria-expanded="false" aria-controls="step-panel" data-step="1"><div class="num">1</div><h3>Find her</h3><p>Filter by gym, training style, experience, and the days and times you train.</p><span class="more">See how <i>▾</i></span></button>
+    <button class="step" type="button" aria-expanded="false" aria-controls="step-panel" data-step="2"><div class="num">2</div><h3>Chat &amp; plan</h3><p>Get to know each other, then pick a day, time and gym for your first workout.</p><span class="more">See how <i>▾</i></span></button>
+    <button class="step" type="button" aria-expanded="false" aria-controls="step-panel" data-step="3"><div class="num">3</div><h3>Train together</h3><p>Log your sets, earn awards and keep your streak going, side by side.</p><span class="more">See how <i>▾</i></span></button>
   </div>
+  <div class="panel" id="step-panel" role="region" aria-live="polite" hidden></div>
+
+  <template id="detail-1">
+    <div class="pd"><div class="pframe"><img src="/assets/img/screen-discover.webp" alt="The Discover screen with a match card for Sophie, 29, at Blood Fitness, showing 3 things in common and a Connect button" width="540" height="1168"></div>
+    <div class="ptext"><h3>Find her</h3>
+      <p>Discover shows female members who train where and when you do, best matches first.</p>
+      <ul><li><b>Filters</b> for age, gym, what she enjoys, experience, days and times</li>
+      <li><b>"In common"</b> tags show what you share: same gym, interests, availability</li>
+      <li><b>Verified badges</b> show who's been checked in person at the gym</li>
+      <li>Tap <b>Connect</b> when someone feels right. She accepts, and it's a pair!</li></ul></div></div>
+  </template>
+  <template id="detail-2">
+    <div class="pd"><div class="pframe"><img src="/assets/img/screen-chat.webp" alt="A chat with Amara ending in a workout invite for Tuesday evening" width="540" height="1168"></div>
+    <div class="ptext"><h3>Chat &amp; plan</h3>
+      <p>Get to know each other first, with no pressure to book straight away.</p>
+      <ul><li><b>Chats open</b> once you've both connected</li>
+      <li><b>Send a workout invite</b> with the day, time, gym and plan, picked from a calendar and clock</li>
+      <li>She can <b>accept, suggest another time</b> or politely decline</li>
+      <li><b>Swap numbers</b> only if you both want to</li></ul></div></div>
+  </template>
+  <template id="detail-3">
+    <div class="pd"><div class="pframe"><img src="/assets/img/screen-awards.webp" alt="The Awards screen with kettlebell badges for sessions together and a monthly challenge" width="540" height="1168"></div>
+    <div class="ptext"><h3>Train together</h3>
+      <p>Meet at the gym, scan each other's code to verify in person, and get going.</p>
+      <ul><li><b>Workout plans</b> ready to follow, or choose your own exercises, or ask PairPlan</li>
+      <li><b>Log your sets</b> and see what you lifted last time</li>
+      <li><b>Kettlebell awards</b> for sessions together, weeks in a row and new bests</li>
+      <li><b>Monthly challenges</b> at your gym, and <b>Train again</b> in one tap</li></ul></div></div>
+  </template>
 </section>
 
 <section>
