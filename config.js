@@ -2,5 +2,5 @@
 // the publishable key only allows what the database lets anyone do (here, join the waitlist).
 window.PAIRHER = {
   supabaseUrl: 'https://yrefjlqxcdhzzgqlexsl.supabase.co',
-  publishableKey: 'PASTE_PUBLISHABLE_KEY_HERE'
+  publishableKey: 'sb_publishable_PjEWVRQko238t0xQ1cGlHA_IRjQDyeS'
 };
