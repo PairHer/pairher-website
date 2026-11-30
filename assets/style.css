@@ -34,6 +34,7 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0
 .ctas{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .store{background:#1D1B1C;color:#fff;border-radius:14px;padding:8px 14px;display:flex;gap:10px;align-items:center;opacity:.92}
 .store svg{width:22px;height:22px;fill:#fff}.store small{display:block;font-size:11px;opacity:.75;line-height:1.2}.store b{font-size:16px;line-height:1.2}
+a.store{text-decoration:none;color:#fff}.store.live{opacity:1;box-shadow:0 0 0 2px #C42F4F}.store.live:hover{transform:translateY(-1px)}
 .note{margin-top:14px;font-size:14px;color:var(--muted)}
 
 .art{position:relative;width:100%;max-width:560px;aspect-ratio:1/1.06;margin:0 auto}
