@@ -107,3 +107,4 @@ button.step[aria-expanded=true] .more i{transform:rotate(180deg)}
 .how-join{text-align:left;max-width:560px;margin:0 auto 22px;padding-left:22px;font-size:17px;line-height:1.55}.how-join li{margin:6px 0}
 .sub.small{font-size:15px;margin-bottom:10px}.credit{font-size:14px;color:var(--muted);font-style:italic;margin:0 0 28px}
 .later{font:500 15px Poppins,sans-serif;color:var(--text,#1D1B1C);max-width:560px;margin:0 auto 14px}
+a.tag{text-decoration:none}a.tag:hover{background:var(--blobA)}
