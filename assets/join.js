@@ -12,6 +12,7 @@ var ANDROID_JOIN_URL = 'https://play.google.com/apps/testing/com.pairher.app';
   if (ANDROID_JOIN_URL) {
     var j = document.getElementById('android-join'); j.href = ANDROID_JOIN_URL; j.hidden = false;
     document.getElementById('android-get').hidden = false;
+    document.getElementById('android-hint').hidden = false;
     document.getElementById('android-ask').hidden = true;
   }
   var other = document.getElementById('show-other');
