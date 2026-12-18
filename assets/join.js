@@ -1,6 +1,6 @@
 // pairher.com/join: show only the steps for this phone.
 // When Google approves the Android closed test, paste its "Join on the web" link here.
-var ANDROID_JOIN_URL = '';
+var ANDROID_JOIN_URL = 'https://play.google.com/apps/testing/com.pairher.app';
 (function () {
   var ua = navigator.userAgent || '';
   var isAndroid = /Android/i.test(ua);
