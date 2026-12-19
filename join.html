@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#FCF6F3">
 <link rel="icon" href="/assets/img/favicon.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/style.css?v=1797600000">
+<link rel="stylesheet" href="/assets/style.css?v=1797700100">
 </head>
 <body>
 <div class="bg" aria-hidden="true">
@@ -17,34 +17,37 @@
 <div class="wrap">
 <nav aria-label="Main">
   <a class="brand" href="/"><img src="/assets/img/logo.png" alt="" width="48" height="33">PairHer</a>
-  <div class="links"><a href="/#how">How it works</a><a href="/#gyms">For gyms</a><a class="pill" href="/join">Become a tester</a></div>
+  <div class="links"><a href="/#how">How it works</a><a href="/#gyms">For gyms</a></div>
 </nav>
 </div>
 <main class="join">
 <h1>Get PairHer</h1>
 <p class="lede">Find a female training partner at your gym.</p>
+<div class="pick" role="tablist" aria-label="Your phone">
+  <button type="button" role="tab" data-pick="ios"><span aria-hidden="true"></span> iPhone</button>
+  <button type="button" role="tab" data-pick="android">Android</button>
+</div>
 
 <section class="device" data-device="ios">
   <h2>On iPhone</h2>
   <a class="step" href="https://apps.apple.com/app/testflight/id899247664">
     <span class="num">1</span><span><b>Get TestFlight</b><small>Apple's free app for trying new apps</small></span></a>
   <a class="step" href="https://testflight.apple.com/join/9zs3vsw9">
-    <span class="num">2</span><span><b>Get PairHer</b><small>Then tap Accept and Install</small></span></a>
+    <span class="num">2</span><span><b>Get PairHer</b><small>Once TestFlight is installed, come back and tap here. Then Accept and Install</small></span></a>
   <p class="hint">Already have TestFlight? Just tap 2. No code needed.</p>
 </section>
 
 <section class="device" data-device="android">
   <h2>On Android</h2>
-  <a class="step" id="android-join" href="#" hidden>
-    <span class="num">1</span><span><b>Join the test</b><small>Tap "Become a tester"</small></span></a>
-  <a class="step" id="android-get" href="https://play.google.com/store/apps/details?id=com.pairher.app" hidden>
-    <span class="num">2</span><span><b>Get PairHer</b><small>Install from Google Play</small></span></a>
-  <a class="step" id="android-ask" href="mailto:hello@pairher.com?subject=PairHer%20Android%20tester&amp;body=Please%20add%20me%20to%20the%20Android%20test.%20My%20Gmail%20address%20is%3A%20">
-    <span class="num">1</span><span><b>Email us your Gmail</b><small>We'll send your link</small></span></a>
-  <p class="hint" id="android-hint" hidden>Says you can't join? <a href="mailto:hello@pairher.com?subject=PairHer%20Android%20tester&amp;body=Please%20add%20me%20to%20the%20Android%20test.%20My%20Gmail%20address%20is%3A%20">Email us your Gmail</a> and we'll add you.</p>
+  <p class="hint">The Android version is invite-only while we test, so it takes 3 steps.</p>
+  <a class="step" href="mailto:hello@pairher.com?subject=PairHer%20Android%20tester&amp;body=Please%20add%20me%20to%20the%20Android%20test.%20My%20Gmail%20address%20is%3A%20">
+    <span class="num">1</span><span><b>Send us your Gmail</b><small>Tap here. We'll add you and reply, usually the same day</small></span></a>
+  <a class="step" id="android-join" href="https://play.google.com/apps/testing/com.pairher.app">
+    <span class="num">2</span><span><b>After we reply: join the test</b><small>Tap here, then "Become a tester"</small></span></a>
+  <a class="step" id="android-get" href="https://play.google.com/store/apps/details?id=com.pairher.app">
+    <span class="num">3</span><span><b>Install PairHer</b><small>Opens Google Play</small></span></a>
+  <p class="hint">Google says you can't join? We haven't added you yet. Wait for our reply, then try step 2 again.</p>
 </section>
-
-<p class="other"><a href="#" id="show-other">On a different phone?</a></p>
 <p class="small">Blood Fitness members: the first 20 testers get PairHer free for life. <a href="/#join">Details</a></p>
 </main>
 <div class="wrap">
@@ -53,6 +56,6 @@
   <nav aria-label="Footer"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:hello@pairher.com">Contact</a></nav>
 </footer>
 </div>
-<script src="/assets/join.js?v=1797630200"></script>
+<script src="/assets/join.js?v=1797700100"></script>
 </body>
 </html>

@@ -121,3 +121,6 @@ a.tag{text-decoration:none}a.tag:hover{background:var(--blobA)}
 .join .step small{display:block;font-size:14px;color:var(--muted,#5C5557);margin-top:2px}
 .join .hint,.join .small{font-size:14px;color:var(--muted,#5C5557)}
 .join .other{margin:4px 0 18px}.join .other[hidden]{display:none}
+.join .pick{display:flex;background:#fff;border-radius:999px;padding:5px;margin:0 auto 26px;max-width:360px;box-shadow:0 6px 20px rgba(116,33,79,.10)}
+.join .pick button{flex:1;border:0;background:transparent;border-radius:999px;padding:14px 10px;font:600 18px Poppins,sans-serif;color:var(--muted,#5C5557);cursor:pointer}
+.join .pick button.on{background:var(--button,#C42F4F);color:#fff}
